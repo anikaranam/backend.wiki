@@ -16,4 +16,5 @@
 * add interface in translation tool for managing swagger files, translation file, and schema
 * split backend into more microservices
 * testing
+* dynamoDB and rds
 
